@@ -1,0 +1,3 @@
+import{resolveToken}from'./model';
+const tokens={surface:'#ffffff',text:'#1b2b35',accent:'#2a6686'};
+export function TokenDemo(){const legacySurface=resolveToken('panelSurface',tokens,'#ffffff');const legacyText=resolveToken('panelText',tokens,'#1b2b35');return <main className="page"><p className="eyebrow">DESIGN SYSTEM MIGRATION</p><h1>Legacy panel</h1><section style={{background:legacySurface,color:legacyText}}><b>Workspace access</b><p>This component still requests legacy token names.</p><button style={{background:resolveToken('accent',tokens,'#2a6686')}}>Manage access</button></section><p>Compare the panel in light and dark browser themes.</p></main>}
