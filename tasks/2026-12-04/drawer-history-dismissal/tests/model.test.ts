@@ -1,0 +1,1 @@
+import{describe,expect,it}from"vitest";import{backAction}from"../src/model";describe("mobile drawer browser history",()=>{it("closes an open drawer before navigating away",()=>expect(backAction(true)).toBe("close-drawer"));it("allows navigation when the drawer is already closed",()=>expect(backAction(false)).toBe("navigate"))});
