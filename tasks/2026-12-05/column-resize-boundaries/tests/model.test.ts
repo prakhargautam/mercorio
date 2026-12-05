@@ -1,0 +1,1 @@
+import{describe,expect,it}from"vitest";import{resizeColumn}from"../src/model";describe("column resize boundaries",()=>{it("clamps to the minimum width",()=>expect(resizeColumn(180,-80,160,360)).toBe(160));it("clamps to the maximum width",()=>expect(resizeColumn(340,80,160,360)).toBe(360));it("keeps an in-range drag delta",()=>expect(resizeColumn(220,30,160,360)).toBe(250))});
