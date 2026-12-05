@@ -1,0 +1,1 @@
+import{describe,expect,it}from"vitest";import{canStartSubmission}from"../src/model";describe("checkout submit lock",()=>{it("allows the first submission",()=>expect(canStartSubmission(false)).toBe(true));it("blocks another submit while a request is pending",()=>expect(canStartSubmission(true)).toBe(false))});
